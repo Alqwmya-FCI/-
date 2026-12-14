@@ -4,7 +4,9 @@
     <script>
       if (window.location.hostname.includes("github.io")) {
         let newPath = window.location.pathname.replace(/^\/-\/?/, "/");
-        window.location.replace("https://alqwmya.com" + newPath + window.location.search);
+        if (newPath && newPath !== "/") {
+          window.location.replace("https://alqwmya.com" + newPath + window.location.search);
+        }
       }
     </script>
     <script>
@@ -22,8 +24,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="مصنع القومية" />
-    <link rel="manifest" href="/manifest.json" />
-    <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="apple-touch-icon" href="./pwa-192x192.png" />
     
     <title>مصنع القومية للصناعات الأسمنتية | طوب أسمنتي، إنترلوك، بردورات، بلوك مفرغ</title>
     <meta name="description" content="مصنع القومية للصناعات الأسمنتية - رواد صناعة وتوريد الطوب الأسمنتي المصمت، الإنترلوك الآلي، البردورات الخرسانية، والبلوك المفرغ في مصر بأعلى معايير الجودة منذ 1996. المقر: الإسماعيلية، فايد، طريق الإسماعيلية السويس بعد كلية ضباط الاحتياط." />
@@ -38,12 +40,12 @@
     <meta name="ICBM" content="30.327, 32.298" />
 
     <link rel="canonical" href="https://alqwmya.com/" />
-    <link rel="preload" as="image" href="/images/اساسي2.webp" type="image/webp" fetchpriority="high" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/logo.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/images/logo.png" />
+    <link rel="preload" as="image" href="./logo.png" type="image/png" fetchpriority="high" />
+    <link rel="shortcut icon" href="./favicon.ico" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./images/logo.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./images/logo.png" />
     
     <meta property="og:locale" content="ar_EG" />
     <meta property="og:type" content="website" />
@@ -63,7 +65,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@500;700;800;900&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
     
     <script type="application/ld+json">
     {
@@ -214,8 +216,8 @@
       img { -webkit-user-drag: none; user-drag: none; }
       ::selection { background: transparent; }
     </style>
-    <script type="module" crossorigin src="/assets/index-Cg5WIxdM.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DqpfYXc6.css">
+    <script type="module" crossorigin src="./assets/index-BfTQ3zCn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cb1c_m7r.css">
   </head>
   <body>
     <div id="root"></div>
