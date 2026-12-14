@@ -1,1 +1,0 @@
-import{c as r}from"./index-CRkLhowP.js";const e=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],n=r("chevron-right",e);function o(t){return t?t.startsWith("http://")||t.startsWith("https://")?t:encodeURI(t):""}export{n as C,o as i};
